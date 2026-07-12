@@ -1,14 +1,10 @@
-# 👋 Hello, I'm Saket Ranjan
-
-🎯 Senior Lead Engineer | SaaS Specialist | Automation Architect  
-📍 Based in Gurugram, India | Hybrid Workstyle  
-🧠 10+ Years of Experience in Software Development  
-
----
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/71991c8e-8937-41d3-818a-f462740fa321" />
 
 ## 🚀 About Me
 
-I'm a passionate and results-driven software engineer with over a decade of experience designing and delivering high-impact SaaS applications and automation tools. My work spans enterprise-grade platforms, intelligent automation, and scalable backend systems. I thrive on solving complex problems and building tools that enhance productivity and efficiency.
+I'm a passionate and results-driven software engineer with over 13+ years of experience designing and delivering high-impact SaaS applications and automation tools. My work spans enterprise-grade platforms, intelligent automation, and scalable backend systems. I thrive on solving complex problems and building tools that enhance productivity and efficiency.
+
+📍 Based in Gurugram, India | Hybrid Workstyle  
 
 ---
 
